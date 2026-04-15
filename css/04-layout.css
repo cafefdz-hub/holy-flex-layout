@@ -1,0 +1,31 @@
+/* 
+   LAYOUT ARCHITECTURE
+   Strategy: Mobile First Flexbox
+   Source: MDN Flexbox Guide
+*/
+
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 100vh;
+}
+
+.layout-wrapper {
+  /* body */
+  flex: 1;
+
+  /* new display flex for main-content */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Desktop */
+@media (width >=768px) {
+  .layout-wrapper {
+    flex-direction: row;
+  }
+  .sidebar {
+   min-width: 200px ;
+  }
+}

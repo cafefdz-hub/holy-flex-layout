@@ -1,0 +1,34 @@
+/* 
+   DESIGN TOKENS (Variables)
+   Goal: Single source of truth for colors and spacing.
+   Source: W3C CSS Custom Properties
+*/
+
+/* etiketa html */
+:root {
+    /* --- Debug Palette (High Contrast) --- */
+    --color-header: rgba(255, 0, 0, 0.1);      /* Light Red */
+    --color-outline-header: red;
+    
+    --color-footer: rgba(128, 0, 128, 0.1);    /* Light Purple */
+    --color-outline-footer: purple;
+    
+    --color-main: rgba(0, 128, 0, 0.1);        /* Light Green */
+    --color-outline-main: green;
+    
+    --color-aside: rgba(0, 0, 255, 0.1);       /* Light Blue */
+    --color-outline-aside: blue;
+    
+    --color-nav-link: #333;
+    --color-nav-hover: #000;
+
+    /* --- Spacing Scale --- */
+    --space-sm: 0.5rem;  /* 8px */
+    --space-md: 1rem;    /* 16px */
+    --space-lg: 2rem;    /* 32px */
+    
+    /* --- Layout Breakpoints --- */
+    /* Mobile First: We write default CSS for mobile, 
+       then override for screens LARGER than this */
+    --breakpoint-desktop: 768px;
+}

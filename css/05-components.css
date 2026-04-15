@@ -1,0 +1,31 @@
+/* 
+   COMPONENT VISUALS (DEBUG MODE)
+   Goal: Visualize the boxes using outlines.
+   Note: We use 'outline' instead of 'border' so it doesn't 
+   affect the box size calculations.
+*/
+
+.site-header {
+   background-color: var(--color-header);
+   outline: 2px dashed var(--color-outline-header);
+}
+
+.site-footer {
+   background-color: var(--color-footer);
+   outline: 2px dashed var(--color-outline-footer);
+}
+
+.main-content {
+   background-color: var(--color-main);
+   outline: 2px dashed var(--color-outline-main);
+}
+
+.sidebar {
+   background-color: var(--color-aside);
+   outline: 2px dashed var(--color-outline-aside);
+}
+
+.main-content {
+   flex: 1;
+   min-height: 100%;
+}

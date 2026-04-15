@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- CRITICAL: Ensures mobile-first media queries work on physical devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- browser tab name -->
+    <title>Holy Flex Layout - Learning Project</title>
+
+
+    <!-- Link only to the main aggregator file -->
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+<!-- body layout.css -->
+
+<body>
+
+    <!-- Header: Full Width -->
+    <header class="site-header">
+        <h1>Holy Flex Layout</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Main Wrapper: Contains Sidebars and Content -->
+    <!-- This flex container changes direction based on screen size -->
+    <div class="layout-wrapper">
+
+        <!-- Left Sidebar -->
+        <aside class="sidebar sidebar-left">
+            <h2>Left Nav</h2>
+            <nav>
+                <a href="#">1</a>
+                <a href="#">2</a>
+                <a href="#">3</a>
+            </nav>
+        </aside>
+
+        <!-- Main Content: Grows to fill space-->
+        <main class="main-content">
+            <h2>Main Content</h2>
+            <p>This is the primary content area. Resize the browser to see the Flexbox magic happen.</p>
+            <p>On mobile, I am below the sidebars. On desktop, I am in the middle.</p>
+
+            <p></p>
+
+        </main>
+
+        <!-- Right Sidebar -->
+        <aside class="sidebar sidebar-right">
+            <h2>Right Nav</h2>
+            <nav>
+                <a href="#">4</a>
+                <a href="#">5</a>
+                <a href="#">6</a>
+            </nav>
+        </aside>
+
+    </div>
+
+    <!-- Footer: Full Width, Sticks to bottom -->
+    <footer class="site-footer">
+        <!-- HTML entity &copy; -->
+        <p>&copy; 2026 Holy Flex Practice</p>
+    </footer>
+
+</body>
+
+</html>

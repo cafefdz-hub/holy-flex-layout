@@ -1,0 +1,52 @@
+/* 
+   RESET & NORMALIZATION 
+   Source: Josh Comeau / Andy Bell Modern Reset
+   Goal: Ensure consistent box model across browsers.
+*/
+
+/* 1. Use border-box so padding doesn't increase width */
+/* 
+
+selector
+    universal selector *
+*/
+*, *::before, *::after {
+    /* css declaration */
+    box-sizing: border-box;
+}
+
+/* 2. Remove default margins that browsers add to body/elements */
+/* type selector */
+body, h1, h2, h3, p, figure, blockquote, dl, dd {
+    margin: 0;
+}
+
+/* 3. Set core root defaults */
+html {
+    /* Prevents zoom on mobile double-tap */
+    -webkit-text-size-adjust: 100%; 
+}
+
+/* 4. Simplify image handling */
+img, picture, video, canvas, svg {
+    display: block;
+    max-width: 100%;
+}
+
+/* 5. Inherit fonts for inputs and buttons */
+input, button, textarea, select {
+    font: inherit;
+}
+
+/* 6. Remove list styles for navigation */
+ul, ol {
+    list-style: none;
+    padding: 0;
+}
+
+/* 7. Ensure body takes full height for sticky footer */
+body {
+    /* v - view h - height === 100% */
+    min-height: 100vh; 
+    /* min-height: 100%;  */
+}

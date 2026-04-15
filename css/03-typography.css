@@ -1,0 +1,37 @@
+/* 
+   TYPOGRAPHY
+   Source: Google Fonts
+   Goal: Readable text stack.
+*/
+
+/* 1. Import Google Font (Inter) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+
+/* 2. Apply font to body */
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    line-height: 1.5; /* Improves readability */
+    color: #1a1a1a;
+}
+
+/* 3. Headings */
+h1, h2, h3 {
+    line-height: 1.2;
+    margin-bottom: var(--space-sm);
+    font-weight: 700;
+}
+
+h1 { font-size: 2rem; }
+h2 { font-size: 1.5rem; }
+
+/* 4. Links anchor */
+a {
+    color: var(--color-nav-link);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+a:hover {
+    color: var(--color-nav-hover);
+    text-decoration: underline;
+}
